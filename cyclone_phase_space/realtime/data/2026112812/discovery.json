@@ -1,0 +1,25 @@
+{
+  "cycle": "2026112812",
+  "mslp_below_hpa": 980.0,
+  "lat_above": 0.0,
+  "max_per_day": 6,
+  "lows": [
+    {
+      "lat": 60.56,
+      "lon": -39.78,
+      "mslp_hpa": 970.21,
+      "basin": "NATL",
+      "action": "known",
+      "storm": "AUTO_261126_01",
+      "distance_km": 364
+    },
+    {
+      "lat": 60.53,
+      "lon": -17.21,
+      "mslp_hpa": 978.64,
+      "basin": "NATL",
+      "action": "added",
+      "storm": "AUTO_261128_01"
+    }
+  ]
+}
