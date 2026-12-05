@@ -1,0 +1,55 @@
+{
+  "cycle": "2026120412",
+  "name": "AUTO_261204_02",
+  "status": "ok",
+  "code_version": "ce92105",
+  "seed": {
+    "lat": 48.44,
+    "lon": -158.64,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026120412"
+  },
+  "start_fhr": 0,
+  "end_fhr": 36,
+  "fixes": 7,
+  "start": {
+    "lat": 48.44,
+    "lon": -158.64,
+    "mslp_hpa": 978.4
+  },
+  "end": {
+    "lat": 54.09,
+    "lon": -139.28,
+    "mslp_hpa": 990.9
+  },
+  "min_mslp_hpa": 978.4,
+  "onset_standard_h": null,
+  "completion_standard_h": 30,
+  "onset_hart_h": null,
+  "completion_hart_h": 30,
+  "bands": "hart",
+  "class_sequence": "3 0, 1 6-18, 5 24-36",
+  "class_sequence_standard": "3 0, 1 6-24, 5 30-36",
+  "fsu_number": 38,
+  "fsu": {
+    "number": 38,
+    "lat": 48.68,
+    "lon": -158.32,
+    "distance_km": 36,
+    "url": "http://moe.met.fsu.edu/cyclonephase/gfs/fcst/archive/26120412/38.html"
+  },
+  "track_end": "merged into AUTO_261129_01 at +48 h",
+  "merged_into": {
+    "name": "AUTO_261129_01",
+    "fhr": 48,
+    "distance_km": 0
+  },
+  "note": "merged into AUTO_261129_01 at +48 h",
+  "discovered": {
+    "lat": 48.44,
+    "lon": -158.64,
+    "mslp_hpa": 978.44,
+    "basin": "NPAC"
+  }
+}
