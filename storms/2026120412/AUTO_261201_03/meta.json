@@ -1,0 +1,37 @@
+{
+  "cycle": "2026120412",
+  "name": "AUTO_261201_03",
+  "status": "ok",
+  "code_version": "ce92105",
+  "seed": {
+    "lat": 71.0,
+    "lon": -25.44,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "stored seed of 2026120312; the track of 2026120312 has no fix at +24 h"
+  },
+  "start_fhr": 0,
+  "end_fhr": 54,
+  "fixes": 10,
+  "start": {
+    "lat": 70.98,
+    "lon": -25.42,
+    "mslp_hpa": 999.8
+  },
+  "end": {
+    "lat": 66.0,
+    "lon": -33.43,
+    "mslp_hpa": 1017.5
+  },
+  "min_mslp_hpa": 992.2,
+  "onset_standard_h": 18,
+  "completion_standard_h": 18,
+  "onset_hart_h": null,
+  "completion_hart_h": 0,
+  "bands": "hart",
+  "class_sequence": "- 0-12, 2 18, - 24-48, 5 54",
+  "class_sequence_standard": "- 0-12, 6 18, - 24-48, 4 54",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "no minimum within 600 km of 64.0,-35.9 at or below 1041 hPa and within 1080 km of the last fix at +66 h"
+}

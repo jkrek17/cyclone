@@ -1,0 +1,38 @@
+{
+  "cycle": "2026121012",
+  "name": "AUTO_261207_01",
+  "status": "ok",
+  "code_version": "47fb084",
+  "seed": {
+    "lat": 47.96,
+    "lon": -33.64,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "track of 2026120912 at +24 h"
+  },
+  "start_fhr": 0,
+  "end_fhr": 18,
+  "fixes": 4,
+  "start": {
+    "lat": 47.81,
+    "lon": -33.97,
+    "mslp_hpa": 1012.6
+  },
+  "end": {
+    "lat": 51.72,
+    "lon": -27.78,
+    "mslp_hpa": 1012.7
+  },
+  "min_mslp_hpa": 1012.6,
+  "onset_standard_h": 0,
+  "completion_standard_h": 0,
+  "onset_hart_h": 0,
+  "completion_hart_h": 0,
+  "bands": "hart",
+  "class_sequence": "4 0, - 6-18",
+  "class_sequence_standard": "4 0, - 6-18",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "outside a closed low at +24, +30 h (1013 hPa at +30 h)",
+  "ended": "filled: 0 h MSLP above 1000 hPa in 2 consecutive cycles; marked inactive"
+}

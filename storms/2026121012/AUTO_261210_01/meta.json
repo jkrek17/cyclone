@@ -1,0 +1,49 @@
+{
+  "cycle": "2026121012",
+  "name": "AUTO_261210_01",
+  "status": "ok",
+  "code_version": "47fb084",
+  "seed": {
+    "lat": 1.92,
+    "lon": 74.76,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026121012"
+  },
+  "start_fhr": 0,
+  "end_fhr": 78,
+  "fixes": 14,
+  "start": {
+    "lat": 1.92,
+    "lon": 74.76,
+    "mslp_hpa": 973.0
+  },
+  "end": {
+    "lat": 5.81,
+    "lon": 69.47,
+    "mslp_hpa": 1010.0
+  },
+  "min_mslp_hpa": 973.0,
+  "onset_standard_h": null,
+  "completion_standard_h": 66,
+  "onset_hart_h": null,
+  "completion_hart_h": 60,
+  "bands": "hart",
+  "class_sequence": "0 0-36, - 42-48, 0 54, - 60, 0 66, 6 72, - 78",
+  "class_sequence_standard": "0 0-36, - 42-48, 0 54, - 60, 0 66, 6 72, - 78",
+  "fsu_number": 5,
+  "fsu": {
+    "number": 5,
+    "lat": 2.32,
+    "lon": 74.71,
+    "distance_km": 45,
+    "url": "http://moe.met.fsu.edu/cyclonephase/gfs/fcst/archive/26121012/5.html"
+  },
+  "track_end": "no minimum within 600 km of 7.4,71.4 at or below 1034 hPa and within 1080 km of the last fix at +90 h",
+  "discovered": {
+    "lat": 1.92,
+    "lon": 74.76,
+    "mslp_hpa": 972.95,
+    "basin": "TROP"
+  }
+}

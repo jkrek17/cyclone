@@ -1,0 +1,43 @@
+{
+  "cycle": "2026120512",
+  "name": "AUTO_261205_01",
+  "status": "ok",
+  "code_version": "0458240",
+  "seed": {
+    "lat": 52.78,
+    "lon": -171.26,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026120512"
+  },
+  "start_fhr": 0,
+  "end_fhr": 72,
+  "fixes": 13,
+  "start": {
+    "lat": 52.78,
+    "lon": -171.26,
+    "mslp_hpa": 978.1
+  },
+  "end": {
+    "lat": 51.39,
+    "lon": -179.2,
+    "mslp_hpa": 995.2
+  },
+  "min_mslp_hpa": 973.3,
+  "onset_standard_h": 0,
+  "completion_standard_h": 0,
+  "onset_hart_h": 0,
+  "completion_hart_h": 0,
+  "bands": "hart",
+  "class_sequence": "- 0, 4 6, 5 12, 1 18-72",
+  "class_sequence_standard": "- 0, 3 6, 1 12-72",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "outside a closed low at +78, +84 h (1007 hPa at +84 h)",
+  "discovered": {
+    "lat": 52.78,
+    "lon": -171.26,
+    "mslp_hpa": 978.07,
+    "basin": "NPAC"
+  }
+}
