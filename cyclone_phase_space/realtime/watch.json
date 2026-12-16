@@ -1466,9 +1466,9 @@
     },
     {
       "name": "AUTO_261208_01",
-      "lat": 62.77,
-      "lon": -25.66,
-      "cycle": "2026121412",
+      "lat": 64.19,
+      "lon": -22.55,
+      "cycle": "2026121512",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026120812: 979.66 hPa, NATL.",
@@ -1509,9 +1509,9 @@
     },
     {
       "name": "AUTO_261212_01",
-      "lat": 62.28,
-      "lon": -150.19,
-      "cycle": "2026121412",
+      "lat": 62.29,
+      "lon": -150.29,
+      "cycle": "2026121512",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026121212: 966.44 hPa, NPAC.",
@@ -1535,8 +1535,9 @@
       "cycle": "2026121412",
       "fhr0": 0,
       "fhr1": null,
-      "notes": "Found automatically at 0 h of 2026121412: 963.35 hPa, NPAC.",
-      "active": true
+      "notes": "Found automatically at 0 h of 2026121412: 963.35 hPa, NPAC. Inactive from 2026121512: merged into AUTO_261212_01.",
+      "active": false,
+      "ended_cycle": "2026121512"
     },
     {
       "name": "AUTO_261214_02",
@@ -1551,9 +1552,9 @@
     },
     {
       "name": "AUTO_261214_03",
-      "lat": 45.14,
-      "lon": -176.4,
-      "cycle": "2026121412",
+      "lat": 50.98,
+      "lon": -155.81,
+      "cycle": "2026121512",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026121412: 968.89 hPa, NPAC.",
@@ -1561,12 +1562,22 @@
     },
     {
       "name": "AUTO_261214_04",
-      "lat": 60.15,
-      "lon": -85.43,
-      "cycle": "2026121412",
+      "lat": 60.54,
+      "lon": -79.58,
+      "cycle": "2026121512",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026121412: 977.21 hPa, NATL.",
+      "active": true
+    },
+    {
+      "name": "AUTO_261215_01",
+      "lat": 43.92,
+      "lon": 174.58,
+      "cycle": "2026121512",
+      "fhr0": 0,
+      "fhr1": null,
+      "notes": "Found automatically at 0 h of 2026121512: 963.47 hPa, NPAC.",
       "active": true
     }
   ]
