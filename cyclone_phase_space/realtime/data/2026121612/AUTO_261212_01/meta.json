@@ -1,0 +1,44 @@
+{
+  "cycle": "2026121612",
+  "name": "AUTO_261212_01",
+  "status": "ok",
+  "code_version": "d3d06bc",
+  "seed": {
+    "lat": 71.95,
+    "lon": -134.92,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "track of 2026121512 at +24 h"
+  },
+  "start_fhr": 0,
+  "end_fhr": 114,
+  "fixes": 20,
+  "start": {
+    "lat": 71.56,
+    "lon": -134.17,
+    "mslp_hpa": 1005.8
+  },
+  "end": {
+    "lat": 81.12,
+    "lon": 175.38,
+    "mslp_hpa": 999.0
+  },
+  "min_mslp_hpa": 997.0,
+  "onset_standard_h": 0,
+  "completion_standard_h": 0,
+  "onset_hart_h": 0,
+  "completion_hart_h": 0,
+  "bands": "hart",
+  "class_sequence": "- 0-18, 4 24-48, - 54-66, 4 72, 6 78-90, - 96-108, 5 114",
+  "class_sequence_standard": "- 0-18, 4 24-42, 6 48, - 54-66, 6 72-90, - 96-108, 6 114",
+  "fsu_number": 24,
+  "fsu": {
+    "number": 24,
+    "lat": 71.85,
+    "lon": -133.94,
+    "distance_km": 33,
+    "url": "http://moe.met.fsu.edu/cyclonephase/gfs/fcst/archive/26121612/24.html"
+  },
+  "track_end": "outside a closed low at +120, +126 h (1006 hPa at +126 h)",
+  "ended": "filled: 0 h MSLP above 1000 hPa in 2 consecutive cycles; marked inactive"
+}
