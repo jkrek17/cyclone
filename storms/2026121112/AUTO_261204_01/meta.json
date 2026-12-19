@@ -1,0 +1,37 @@
+{
+  "cycle": "2026121112",
+  "name": "AUTO_261204_01",
+  "status": "ok",
+  "code_version": "15ffbaf",
+  "seed": {
+    "lat": 59.09,
+    "lon": -135.38,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "stored seed of 2026121012; the track of 2026121012 has no fix at +24 h"
+  },
+  "start_fhr": 0,
+  "end_fhr": 0,
+  "fixes": 1,
+  "start": {
+    "lat": 58.69,
+    "lon": -139.27,
+    "mslp_hpa": 1010.5
+  },
+  "end": {
+    "lat": 58.69,
+    "lon": -139.27,
+    "mslp_hpa": 1010.5
+  },
+  "min_mslp_hpa": 1010.5,
+  "onset_standard_h": 0,
+  "completion_standard_h": 0,
+  "onset_hart_h": null,
+  "completion_hart_h": 0,
+  "bands": "hart",
+  "class_sequence": "- 0",
+  "class_sequence_standard": "- 0",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "outside a closed low at +0, +6 h (1014 hPa at +6 h)"
+}

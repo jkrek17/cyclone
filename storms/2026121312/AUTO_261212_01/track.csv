@@ -1,0 +1,3 @@
+fhr,valid,lat,lon,mslp_hpa,hvtl,hvtu,hb,idx,class,hvtl_hart,hvtu_hart,hb_track,motion_kt,heading_deg,steering_heading_deg,steering_kt,hb_hart,class_hart
+0,2026-12-13T12:00Z,59.78,-149.31,987.4,-140.0,-267.3,44.8,-2.76,4,-140.7,-261.1,-26.7,14.0,270.1,47.3,24.5,-17.1,5
+6,2026-12-13T18:00Z,59.78,-152.08,990.3,-264.8,-296.6,86.3,-2.97,4,-254.7,-306.4,-46.0,14.0,270.1,28.4,23.4,-31.6,5

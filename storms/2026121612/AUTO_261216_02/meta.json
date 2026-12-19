@@ -1,0 +1,49 @@
+{
+  "cycle": "2026121612",
+  "name": "AUTO_261216_02",
+  "status": "ok",
+  "code_version": "d3d06bc",
+  "seed": {
+    "lat": 69.22,
+    "lon": -12.71,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026121612"
+  },
+  "start_fhr": 0,
+  "end_fhr": 78,
+  "fixes": 14,
+  "start": {
+    "lat": 69.22,
+    "lon": -12.71,
+    "mslp_hpa": 977.8
+  },
+  "end": {
+    "lat": 77.3,
+    "lon": 20.44,
+    "mslp_hpa": 993.2
+  },
+  "min_mslp_hpa": 977.7,
+  "onset_standard_h": 30,
+  "completion_standard_h": 30,
+  "onset_hart_h": 36,
+  "completion_hart_h": 36,
+  "bands": "hart",
+  "class_sequence": "- 0, 1 6, 0 12, 1 18, 5 24, 4 30-48, 3 54, 4 60, - 66-78",
+  "class_sequence_standard": "- 0, 1 6, 0 12, 1 18, 4 24-48, 3 54-60, - 66-78",
+  "fsu_number": 17,
+  "fsu": {
+    "number": 17,
+    "lat": 69.21,
+    "lon": -12.77,
+    "distance_km": 3,
+    "url": "http://moe.met.fsu.edu/cyclonephase/gfs/fcst/archive/26121612/17.html"
+  },
+  "track_end": "outside a closed low at +84, +90 h (996 hPa at +90 h)",
+  "discovered": {
+    "lat": 69.22,
+    "lon": -12.71,
+    "mslp_hpa": 977.8,
+    "basin": "NATL"
+  }
+}
