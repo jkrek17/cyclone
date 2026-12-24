@@ -1,0 +1,42 @@
+{
+  "cycle": "2026122412",
+  "name": "AUTO_261221_01",
+  "status": "ok",
+  "code_version": "1237f8c",
+  "seed": {
+    "lat": 53.21,
+    "lon": -164.06,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "track of 2026122312 at +24 h"
+  },
+  "start_fhr": 0,
+  "end_fhr": 198,
+  "fixes": 34,
+  "start": {
+    "lat": 53.55,
+    "lon": -164.19,
+    "mslp_hpa": 965.0
+  },
+  "end": {
+    "lat": 48.98,
+    "lon": -137.51,
+    "mslp_hpa": 995.4
+  },
+  "min_mslp_hpa": 964.9,
+  "onset_standard_h": 54,
+  "completion_standard_h": 78,
+  "onset_hart_h": 84,
+  "completion_hart_h": 84,
+  "bands": "hart",
+  "class_sequence": "0 0-6, 1 12-36, - 42-60, 5 66-72, - 78, 4 84-90, 3 96-108, 4 114, - 120-126, 0 132-138, - 144-150, 1 156, 0 162-174, 1 180-186, - 192-198",
+  "class_sequence_standard": "0 0-6, 1 12-36, - 42-60, 3 66, 4 72, - 78, 4 84-90, 3 96, 4 102, 3 108, 4 114, - 120-126, 0 132-138, - 144-150, 1 156, 0 162-168, 1 174-186, - 192-198",
+  "fsu_number": 7,
+  "fsu": {
+    "number": 7,
+    "lat": 53.64,
+    "lon": -164.13,
+    "distance_km": 11,
+    "url": "http://moe.met.fsu.edu/cyclonephase/gfs/fcst/archive/26122412/7.html"
+  }
+}
