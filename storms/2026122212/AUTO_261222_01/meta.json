@@ -1,0 +1,49 @@
+{
+  "cycle": "2026122212",
+  "name": "AUTO_261222_01",
+  "status": "ok",
+  "code_version": "ba36c1f",
+  "seed": {
+    "lat": 58.81,
+    "lon": -30.26,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026122212"
+  },
+  "start_fhr": 0,
+  "end_fhr": 18,
+  "fixes": 4,
+  "start": {
+    "lat": 58.81,
+    "lon": -30.26,
+    "mslp_hpa": 974.4
+  },
+  "end": {
+    "lat": 61.1,
+    "lon": -21.72,
+    "mslp_hpa": 974.6
+  },
+  "min_mslp_hpa": 971.6,
+  "onset_standard_h": 0,
+  "completion_standard_h": null,
+  "onset_hart_h": 0,
+  "completion_hart_h": 0,
+  "bands": "hart",
+  "class_sequence": "- 0, 3 6, - 12, 5 18",
+  "class_sequence_standard": "- 0, 3 6, - 12, 3 18",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "merged into AUTO_261220_01 at +24 h",
+  "merged_into": {
+    "name": "AUTO_261220_01",
+    "fhr": 24,
+    "distance_km": 0
+  },
+  "note": "merged into AUTO_261220_01 at +24 h",
+  "discovered": {
+    "lat": 58.81,
+    "lon": -30.26,
+    "mslp_hpa": 974.45,
+    "basin": "NATL"
+  }
+}
