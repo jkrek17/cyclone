@@ -1,0 +1,15 @@
+{
+  "cycle": "2026122712",
+  "name": "AUTO_261225_03",
+  "status": "merged",
+  "reason": "At 0 h of 2026122712 within 0 km of AUTO_261225_02; merged into AUTO_261225_02, marked inactive.",
+  "code_version": "b65ddd2",
+  "seed": {
+    "lat": 70.28,
+    "lon": -14.39,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "track of 2026122612 at +24 h"
+  },
+  "fsu_number": null
+}

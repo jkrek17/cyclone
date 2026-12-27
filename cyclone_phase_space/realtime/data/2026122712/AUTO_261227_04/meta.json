@@ -1,0 +1,43 @@
+{
+  "cycle": "2026122712",
+  "name": "AUTO_261227_04",
+  "status": "ok",
+  "code_version": "b65ddd2",
+  "seed": {
+    "lat": 75.19,
+    "lon": -65.93,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026122712"
+  },
+  "start_fhr": 0,
+  "end_fhr": 48,
+  "fixes": 9,
+  "start": {
+    "lat": 75.19,
+    "lon": -65.93,
+    "mslp_hpa": 977.3
+  },
+  "end": {
+    "lat": 75.31,
+    "lon": -74.31,
+    "mslp_hpa": 1017.0
+  },
+  "min_mslp_hpa": 977.3,
+  "onset_standard_h": 18,
+  "completion_standard_h": 18,
+  "onset_hart_h": null,
+  "completion_hart_h": 0,
+  "bands": "hart",
+  "class_sequence": "4 0, 5 6-12, - 18-48",
+  "class_sequence_standard": "6 0, 5 6, 3 12, - 18-48",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "no minimum within 600 km of 75.2,-72.3 at or below 1041 hPa and within 1080 km of the last fix at +60 h",
+  "discovered": {
+    "lat": 75.19,
+    "lon": -65.93,
+    "mslp_hpa": 977.29,
+    "basin": "NATL"
+  }
+}

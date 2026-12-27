@@ -1653,9 +1653,9 @@
     },
     {
       "name": "AUTO_261220_01",
-      "lat": 62.28,
-      "lon": -16.42,
-      "cycle": "2026122612",
+      "lat": 63.5,
+      "lon": -14.12,
+      "cycle": "2026122712",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026122012: 967.85 hPa, NATL.",
@@ -1707,9 +1707,9 @@
     },
     {
       "name": "AUTO_261223_02",
-      "lat": 74.68,
-      "lon": 91.5,
-      "cycle": "2026122612",
+      "lat": 71.3,
+      "lon": 99.91,
+      "cycle": "2026122712",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026122312: 977.65 hPa, 84.6N 87.5E.",
@@ -1728,13 +1728,14 @@
     },
     {
       "name": "AUTO_261223_04",
-      "lat": 67.33,
-      "lon": -145.03,
-      "cycle": "2026122612",
+      "lat": 67.44,
+      "lon": -143.88,
+      "cycle": "2026122712",
       "fhr0": 0,
       "fhr1": null,
-      "notes": "Found automatically at 0 h of 2026122312: 979.58 hPa, NPAC.",
-      "active": true
+      "notes": "Found automatically at 0 h of 2026122312: 979.58 hPa, NPAC. Inactive from 2026122712: filled.",
+      "active": false,
+      "ended_cycle": "2026122712"
     },
     {
       "name": "AUTO_261224_01",
@@ -1760,9 +1761,9 @@
     },
     {
       "name": "AUTO_261224_03",
-      "lat": 55.46,
-      "lon": -79.7,
-      "cycle": "2026122612",
+      "lat": 57.69,
+      "lon": -77.53,
+      "cycle": "2026122712",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026122412: 977.16 hPa, NATL.",
@@ -1770,13 +1771,14 @@
     },
     {
       "name": "AUTO_261224_04",
-      "lat": 66.12,
-      "lon": -135.12,
-      "cycle": "2026122612",
+      "lat": 65.75,
+      "lon": -130.85,
+      "cycle": "2026122712",
       "fhr0": 0,
       "fhr1": null,
-      "notes": "Found automatically at 0 h of 2026122412: 979.65 hPa, NPAC.",
-      "active": true
+      "notes": "Found automatically at 0 h of 2026122412: 979.65 hPa, NPAC. Inactive from 2026122712: filled.",
+      "active": false,
+      "ended_cycle": "2026122712"
     },
     {
       "name": "AUTO_261225_01",
@@ -1791,9 +1793,9 @@
     },
     {
       "name": "AUTO_261225_02",
-      "lat": 67.94,
-      "lon": -19.32,
-      "cycle": "2026122612",
+      "lat": 69.93,
+      "lon": -12.15,
+      "cycle": "2026122712",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026122512: 974.79 hPa, NATL.",
@@ -1806,8 +1808,9 @@
       "cycle": "2026122612",
       "fhr0": 0,
       "fhr1": null,
-      "notes": "Found automatically at 0 h of 2026122512: 975.70 hPa, NATL.",
-      "active": true
+      "notes": "Found automatically at 0 h of 2026122512: 975.70 hPa, NATL. Inactive from 2026122712: merged into AUTO_261225_02.",
+      "active": false,
+      "ended_cycle": "2026122712"
     },
     {
       "name": "AUTO_261225_04",
@@ -1816,14 +1819,15 @@
       "cycle": "2026122612",
       "fhr0": 0,
       "fhr1": null,
-      "notes": "Found automatically at 0 h of 2026122512: 977.13 hPa, NATL.",
-      "active": true
+      "notes": "Found automatically at 0 h of 2026122512: 977.13 hPa, NATL. Inactive from 2026122712: merged into AUTO_261224_03.",
+      "active": false,
+      "ended_cycle": "2026122712"
     },
     {
       "name": "AUTO_261226_01",
-      "lat": 47.32,
-      "lon": -132.6,
-      "cycle": "2026122612",
+      "lat": 46.57,
+      "lon": -136.24,
+      "cycle": "2026122712",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026122612: 952.36 hPa, NPAC.",
@@ -1831,9 +1835,9 @@
     },
     {
       "name": "AUTO_261226_02",
-      "lat": 49.18,
-      "lon": 153.35,
-      "cycle": "2026122612",
+      "lat": 56.18,
+      "lon": 169.18,
+      "cycle": "2026122712",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026122612: 953.81 hPa, NPAC.",
@@ -1841,9 +1845,9 @@
     },
     {
       "name": "AUTO_261226_03",
-      "lat": 60.51,
-      "lon": -54.45,
-      "cycle": "2026122612",
+      "lat": 61.62,
+      "lon": -56.51,
+      "cycle": "2026122712",
       "fhr0": 0,
       "fhr1": null,
       "notes": "Found automatically at 0 h of 2026122612: 958.12 hPa, NATL.",
@@ -1856,7 +1860,48 @@
       "cycle": "2026122612",
       "fhr0": 0,
       "fhr1": null,
-      "notes": "Found automatically at 0 h of 2026122612: 979.04 hPa, NPAC.",
+      "notes": "Found automatically at 0 h of 2026122612: 979.04 hPa, NPAC. Inactive from 2026122712: no closed low within 400 km of the seed.",
+      "active": false,
+      "ended_cycle": "2026122712"
+    },
+    {
+      "name": "AUTO_261227_01",
+      "lat": 64.63,
+      "lon": -33.14,
+      "cycle": "2026122712",
+      "fhr0": 0,
+      "fhr1": null,
+      "notes": "Found automatically at 0 h of 2026122712: 967.92 hPa, NATL.",
+      "active": true
+    },
+    {
+      "name": "AUTO_261227_02",
+      "lat": 55.22,
+      "lon": 156.17,
+      "cycle": "2026122712",
+      "fhr0": 0,
+      "fhr1": null,
+      "notes": "Found automatically at 0 h of 2026122712: 969.96 hPa, NPAC.",
+      "active": true
+    },
+    {
+      "name": "AUTO_261227_03",
+      "lat": 67.61,
+      "lon": 11.02,
+      "cycle": "2026122712",
+      "fhr0": 0,
+      "fhr1": null,
+      "notes": "Found automatically at 0 h of 2026122712: 971.64 hPa, NATL.",
+      "active": true
+    },
+    {
+      "name": "AUTO_261227_04",
+      "lat": 75.19,
+      "lon": -65.93,
+      "cycle": "2026122712",
+      "fhr0": 0,
+      "fhr1": null,
+      "notes": "Found automatically at 0 h of 2026122712: 977.29 hPa, NATL.",
       "active": true
     }
   ]
