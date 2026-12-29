@@ -1,0 +1,43 @@
+{
+  "cycle": "2026122812",
+  "name": "AUTO_261225_02",
+  "status": "ok",
+  "code_version": "0a84334",
+  "seed": {
+    "lat": 69.93,
+    "lon": -12.15,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "stored seed of 2026122712; the track of 2026122712 has no fix at +24 h"
+  },
+  "start_fhr": 0,
+  "end_fhr": 36,
+  "fixes": 7,
+  "start": {
+    "lat": 66.4,
+    "lon": -11.05,
+    "mslp_hpa": 980.9
+  },
+  "end": {
+    "lat": 65.12,
+    "lon": 17.31,
+    "mslp_hpa": 992.2
+  },
+  "min_mslp_hpa": 980.9,
+  "onset_standard_h": null,
+  "completion_standard_h": null,
+  "onset_hart_h": null,
+  "completion_hart_h": null,
+  "bands": "hart",
+  "class_sequence": "- 0, 1 6-12, - 18-36",
+  "class_sequence_standard": "- 0, 1 6-12, - 18-36",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "merged into AUTO_261220_01 at +42 h",
+  "merged_into": {
+    "name": "AUTO_261220_01",
+    "fhr": 42,
+    "distance_km": 0
+  },
+  "note": "merged into AUTO_261220_01 at +42 h"
+}
