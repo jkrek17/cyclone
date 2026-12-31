@@ -1,0 +1,42 @@
+{
+  "cycle": "2026123012",
+  "mslp_below_hpa": 980.0,
+  "lat_above": 0.0,
+  "max_per_day": 6,
+  "lows": [
+    {
+      "lat": 53.95,
+      "lon": -138.0,
+      "mslp_hpa": 953.79,
+      "basin": "NPAC",
+      "action": "known",
+      "storm": "AUTO_261228_02",
+      "distance_km": 0
+    },
+    {
+      "lat": 59.04,
+      "lon": -6.75,
+      "mslp_hpa": 977.16,
+      "basin": "NATL",
+      "action": "added",
+      "storm": "AUTO_261230_01"
+    },
+    {
+      "lat": 76.73,
+      "lon": 46.16,
+      "mslp_hpa": 978.37,
+      "basin": "76.7N 46.2E",
+      "action": "known",
+      "storm": "AUTO_261228_01",
+      "distance_km": 0
+    },
+    {
+      "lat": 43.77,
+      "lon": -129.08,
+      "mslp_hpa": 978.49,
+      "basin": "NPAC",
+      "action": "added",
+      "storm": "AUTO_261230_02"
+    }
+  ]
+}
