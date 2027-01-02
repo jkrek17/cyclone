@@ -1,0 +1,49 @@
+{
+  "cycle": "2026120112",
+  "name": "AUTO_261201_04",
+  "status": "ok",
+  "code_version": "f5d5a0e",
+  "seed": {
+    "lat": 50.2,
+    "lon": -60.02,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026120112"
+  },
+  "start_fhr": 0,
+  "end_fhr": 120,
+  "fixes": 21,
+  "start": {
+    "lat": 50.2,
+    "lon": -60.02,
+    "mslp_hpa": 973.6
+  },
+  "end": {
+    "lat": 67.97,
+    "lon": -31.0,
+    "mslp_hpa": 1017.7
+  },
+  "min_mslp_hpa": 959.9,
+  "onset_standard_h": 0,
+  "completion_standard_h": 78,
+  "onset_hart_h": 0,
+  "completion_hart_h": 78,
+  "bands": "hart",
+  "class_sequence": "3 0, 4 6, 1 12-18, 5 24-30, 1 36-54, 5 60, 1 66-78, 5 84-90, 4 96, 5 102, 4 108, 5 114-120",
+  "class_sequence_standard": "3 0-12, 1 18-42, 3 48, 1 54-78, 5 84-102, 4 108-120",
+  "fsu_number": 6,
+  "fsu": {
+    "number": 6,
+    "lat": 50.33,
+    "lon": -60.0,
+    "distance_km": 15,
+    "url": "http://moe.met.fsu.edu/cyclonephase/gfs/fcst/archive/26120112/6.html"
+  },
+  "track_end": "no minimum within 600 km of 68.0,-31.0 at or below 1042 hPa and within 1080 km of the last fix at +132 h",
+  "discovered": {
+    "lat": 50.2,
+    "lon": -60.02,
+    "mslp_hpa": 973.59,
+    "basin": "NATL"
+  }
+}

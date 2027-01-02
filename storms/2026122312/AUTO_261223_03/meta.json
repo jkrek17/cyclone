@@ -1,0 +1,49 @@
+{
+  "cycle": "2026122312",
+  "name": "AUTO_261223_03",
+  "status": "ok",
+  "code_version": "fb0584e",
+  "seed": {
+    "lat": 79.92,
+    "lon": 75.34,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026122312"
+  },
+  "start_fhr": 0,
+  "end_fhr": 0,
+  "fixes": 1,
+  "start": {
+    "lat": 79.92,
+    "lon": 75.34,
+    "mslp_hpa": 979.4
+  },
+  "end": {
+    "lat": 79.92,
+    "lon": 75.34,
+    "mslp_hpa": 979.4
+  },
+  "min_mslp_hpa": 979.4,
+  "onset_standard_h": 0,
+  "completion_standard_h": 0,
+  "onset_hart_h": null,
+  "completion_hart_h": 0,
+  "bands": "hart",
+  "class_sequence": "- 0",
+  "class_sequence_standard": "4 0",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "merged into AUTO_261223_02 at +6 h",
+  "merged_into": {
+    "name": "AUTO_261223_02",
+    "fhr": 6,
+    "distance_km": 36
+  },
+  "note": "merged into AUTO_261223_02 at +6 h",
+  "discovered": {
+    "lat": 79.92,
+    "lon": 75.34,
+    "mslp_hpa": 979.38,
+    "basin": "79.9N 75.3E"
+  }
+}

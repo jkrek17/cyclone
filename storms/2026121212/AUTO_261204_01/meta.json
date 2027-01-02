@@ -1,0 +1,15 @@
+{
+  "cycle": "2026121212",
+  "name": "AUTO_261204_01",
+  "status": "lost",
+  "reason": "No closed low within 400 km of the seed 58.7N 139.3W at +0 h of 2026121212 (stored seed of 2026121112; the track of 2026121112 has no fix at +24 h); marked inactive.",
+  "code_version": "1c84073",
+  "seed": {
+    "lat": 58.69,
+    "lon": -139.27,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "stored seed of 2026121112; the track of 2026121112 has no fix at +24 h"
+  },
+  "fsu_number": null
+}

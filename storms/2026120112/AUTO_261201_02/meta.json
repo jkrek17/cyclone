@@ -1,0 +1,49 @@
+{
+  "cycle": "2026120112",
+  "name": "AUTO_261201_02",
+  "status": "ok",
+  "code_version": "f5d5a0e",
+  "seed": {
+    "lat": 62.77,
+    "lon": -172.94,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026120112"
+  },
+  "start_fhr": 0,
+  "end_fhr": 0,
+  "fixes": 1,
+  "start": {
+    "lat": 62.77,
+    "lon": -172.94,
+    "mslp_hpa": 969.4
+  },
+  "end": {
+    "lat": 62.77,
+    "lon": -172.94,
+    "mslp_hpa": 969.4
+  },
+  "min_mslp_hpa": 969.4,
+  "onset_standard_h": null,
+  "completion_standard_h": null,
+  "onset_hart_h": null,
+  "completion_hart_h": null,
+  "bands": "hart",
+  "class_sequence": "- 0",
+  "class_sequence_standard": "- 0",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "merged into AUTO_261201_01 at +6 h",
+  "merged_into": {
+    "name": "AUTO_261201_01",
+    "fhr": 6,
+    "distance_km": 0
+  },
+  "note": "merged into AUTO_261201_01 at +6 h",
+  "discovered": {
+    "lat": 62.77,
+    "lon": -172.94,
+    "mslp_hpa": 969.38,
+    "basin": "NPAC"
+  }
+}

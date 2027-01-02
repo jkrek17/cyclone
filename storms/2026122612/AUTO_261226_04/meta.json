@@ -1,0 +1,49 @@
+{
+  "cycle": "2026122612",
+  "name": "AUTO_261226_04",
+  "status": "ok",
+  "code_version": "50a23e1",
+  "seed": {
+    "lat": 47.07,
+    "lon": -157.77,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026122612"
+  },
+  "start_fhr": 0,
+  "end_fhr": 0,
+  "fixes": 1,
+  "start": {
+    "lat": 47.07,
+    "lon": -157.77,
+    "mslp_hpa": 979.0
+  },
+  "end": {
+    "lat": 47.07,
+    "lon": -157.77,
+    "mslp_hpa": 979.0
+  },
+  "min_mslp_hpa": 979.0,
+  "onset_standard_h": 0,
+  "completion_standard_h": null,
+  "onset_hart_h": null,
+  "completion_hart_h": null,
+  "bands": "hart",
+  "class_sequence": "- 0",
+  "class_sequence_standard": "3 0",
+  "fsu_number": 44,
+  "fsu": {
+    "number": 44,
+    "lat": 46.36,
+    "lon": -154.45,
+    "distance_km": 265,
+    "url": "http://moe.met.fsu.edu/cyclonephase/gfs/fcst/archive/26122612/44.html"
+  },
+  "track_end": "outside a closed low at +6, +12 h (984 hPa at +12 h)",
+  "discovered": {
+    "lat": 47.07,
+    "lon": -157.77,
+    "mslp_hpa": 979.04,
+    "basin": "NPAC"
+  }
+}

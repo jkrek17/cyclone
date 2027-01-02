@@ -1,0 +1,43 @@
+{
+  "cycle": "2026120312",
+  "name": "AUTO_261201_04",
+  "status": "ok",
+  "code_version": "2d6f62c",
+  "seed": {
+    "lat": 60.16,
+    "lon": -38.99,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "track of 2026120112 at +48 h"
+  },
+  "start_fhr": 0,
+  "end_fhr": 72,
+  "fixes": 13,
+  "start": {
+    "lat": 59.48,
+    "lon": -38.7,
+    "mslp_hpa": 972.5
+  },
+  "end": {
+    "lat": 67.67,
+    "lon": -29.86,
+    "mslp_hpa": 1011.6
+  },
+  "min_mslp_hpa": 972.5,
+  "onset_standard_h": 48,
+  "completion_standard_h": 48,
+  "onset_hart_h": 54,
+  "completion_hart_h": 54,
+  "bands": "hart",
+  "class_sequence": "5 0, 4 6, 5 12, 1 18, 3 24, 1 30-36, - 42-54, 4 60-66, - 72",
+  "class_sequence_standard": "1 0-6, 5 12, 1 18-36, - 42-54, 4 60-66, - 72",
+  "fsu_number": 2,
+  "fsu": {
+    "number": 2,
+    "lat": 59.6,
+    "lon": -38.32,
+    "distance_km": 25,
+    "url": "http://moe.met.fsu.edu/cyclonephase/gfs/fcst/archive/26120312/2.html"
+  },
+  "track_end": "no minimum within 600 km of 69.8,-24.3 at or below 1036 hPa and within 1080 km of the last fix at +84 h"
+}

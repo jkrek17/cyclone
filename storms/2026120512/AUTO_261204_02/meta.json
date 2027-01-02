@@ -1,0 +1,49 @@
+{
+  "cycle": "2026120512",
+  "name": "AUTO_261204_02",
+  "status": "ok",
+  "code_version": "0458240",
+  "seed": {
+    "lat": 51.25,
+    "lon": -144.88,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "track of 2026120412 at +24 h"
+  },
+  "start_fhr": 0,
+  "end_fhr": 6,
+  "fixes": 2,
+  "start": {
+    "lat": 50.58,
+    "lon": -146.29,
+    "mslp_hpa": 987.8
+  },
+  "end": {
+    "lat": 52.43,
+    "lon": -142.96,
+    "mslp_hpa": 990.8
+  },
+  "min_mslp_hpa": 987.8,
+  "onset_standard_h": null,
+  "completion_standard_h": null,
+  "onset_hart_h": null,
+  "completion_hart_h": 0,
+  "bands": "hart",
+  "class_sequence": "1 0, 5 6",
+  "class_sequence_standard": "1 0, 5 6",
+  "fsu_number": 19,
+  "fsu": {
+    "number": 19,
+    "lat": 50.66,
+    "lon": -146.32,
+    "distance_km": 9,
+    "url": "http://moe.met.fsu.edu/cyclonephase/gfs/fcst/archive/26120512/19.html"
+  },
+  "track_end": "merged into AUTO_261129_01 at +12 h",
+  "merged_into": {
+    "name": "AUTO_261129_01",
+    "fhr": 12,
+    "distance_km": 0
+  },
+  "note": "merged into AUTO_261129_01 at +12 h"
+}

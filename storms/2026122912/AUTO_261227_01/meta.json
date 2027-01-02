@@ -1,0 +1,37 @@
+{
+  "cycle": "2026122912",
+  "name": "AUTO_261227_01",
+  "status": "ok",
+  "code_version": "3f12acd",
+  "seed": {
+    "lat": 68.42,
+    "lon": -8.78,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "track of 2026122812 at +24 h"
+  },
+  "start_fhr": 0,
+  "end_fhr": 12,
+  "fixes": 3,
+  "start": {
+    "lat": 68.07,
+    "lon": -7.33,
+    "mslp_hpa": 984.4
+  },
+  "end": {
+    "lat": 66.75,
+    "lon": -10.79,
+    "mslp_hpa": 987.9
+  },
+  "min_mslp_hpa": 984.4,
+  "onset_standard_h": null,
+  "completion_standard_h": null,
+  "onset_hart_h": null,
+  "completion_hart_h": null,
+  "bands": "hart",
+  "class_sequence": "0 0-12",
+  "class_sequence_standard": "0 0-12",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "no minimum within 600 km of 65.8,-13.6 at or below 1012 hPa and within 1080 km of the last fix at +24 h"
+}

@@ -1,0 +1,36 @@
+{
+  "cycle": "2026120512",
+  "name": "AUTO_261129_01",
+  "status": "ok",
+  "code_version": "0458240",
+  "seed": {
+    "lat": 56.18,
+    "lon": -144.05,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "track of 2026120412 at +24 h"
+  },
+  "start_fhr": 0,
+  "end_fhr": 198,
+  "fixes": 33,
+  "start": {
+    "lat": 55.87,
+    "lon": -145.81,
+    "mslp_hpa": 989.9
+  },
+  "end": {
+    "lat": 70.72,
+    "lon": -154.01,
+    "mslp_hpa": 1003.6
+  },
+  "min_mslp_hpa": 962.9,
+  "onset_standard_h": 0,
+  "completion_standard_h": 30,
+  "onset_hart_h": 0,
+  "completion_hart_h": 0,
+  "bands": "hart",
+  "class_sequence": "3 0, 4 6-24, 5 30, - 42, 0 48-60, - 66-102, 6 108, - 114-132, 4 138, 5 144, - 150-198",
+  "class_sequence_standard": "3 0-6, 1 12, 4 18-24, 3 30, - 42, 0 48-54, 2 60, - 66-102, 6 108, - 114-132, 6 138-144, - 150-198",
+  "fsu_number": null,
+  "fsu": null
+}

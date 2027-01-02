@@ -1,0 +1,43 @@
+{
+  "cycle": "2026122312",
+  "name": "AUTO_261223_04",
+  "status": "ok",
+  "code_version": "fb0584e",
+  "seed": {
+    "lat": 62.75,
+    "lon": -153.5,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2026122312"
+  },
+  "start_fhr": 0,
+  "end_fhr": 0,
+  "fixes": 1,
+  "start": {
+    "lat": 62.75,
+    "lon": -153.5,
+    "mslp_hpa": 979.6
+  },
+  "end": {
+    "lat": 62.75,
+    "lon": -153.5,
+    "mslp_hpa": 979.6
+  },
+  "min_mslp_hpa": 979.6,
+  "onset_standard_h": null,
+  "completion_standard_h": null,
+  "onset_hart_h": null,
+  "completion_hart_h": null,
+  "bands": "hart",
+  "class_sequence": "- 0",
+  "class_sequence_standard": "- 0",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "outside a closed low at +0, +6 h (975 hPa at +6 h)",
+  "discovered": {
+    "lat": 62.75,
+    "lon": -153.5,
+    "mslp_hpa": 979.58,
+    "basin": "NPAC"
+  }
+}
