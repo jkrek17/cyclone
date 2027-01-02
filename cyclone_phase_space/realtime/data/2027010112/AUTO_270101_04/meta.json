@@ -1,0 +1,43 @@
+{
+  "cycle": "2027010112",
+  "name": "AUTO_270101_04",
+  "status": "ok",
+  "code_version": "880bdea",
+  "seed": {
+    "lat": 56.23,
+    "lon": -169.75,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2027010112"
+  },
+  "start_fhr": 0,
+  "end_fhr": 24,
+  "fixes": 5,
+  "start": {
+    "lat": 56.23,
+    "lon": -169.75,
+    "mslp_hpa": 978.4
+  },
+  "end": {
+    "lat": 52.59,
+    "lon": -162.07,
+    "mslp_hpa": 989.4
+  },
+  "min_mslp_hpa": 978.4,
+  "onset_standard_h": null,
+  "completion_standard_h": null,
+  "onset_hart_h": null,
+  "completion_hart_h": null,
+  "bands": "hart",
+  "class_sequence": "1 0-6, - 12-24",
+  "class_sequence_standard": "1 0-6, - 12-24",
+  "fsu_number": null,
+  "fsu": null,
+  "track_end": "no minimum within 600 km of 51.5,-159.8 at or below 1013 hPa and within 1080 km of the last fix at +36 h",
+  "discovered": {
+    "lat": 56.23,
+    "lon": -169.75,
+    "mslp_hpa": 978.42,
+    "basin": "NPAC"
+  }
+}

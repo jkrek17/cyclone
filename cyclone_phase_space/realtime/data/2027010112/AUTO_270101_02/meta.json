@@ -1,0 +1,55 @@
+{
+  "cycle": "2027010112",
+  "name": "AUTO_270101_02",
+  "status": "ok",
+  "code_version": "880bdea",
+  "seed": {
+    "lat": 46.95,
+    "lon": 146.77,
+    "fhr0": 0,
+    "fhr1": null,
+    "source": "automatic discovery at 0 h of 2027010112"
+  },
+  "start_fhr": 0,
+  "end_fhr": 12,
+  "fixes": 3,
+  "start": {
+    "lat": 46.95,
+    "lon": 146.77,
+    "mslp_hpa": 969.9
+  },
+  "end": {
+    "lat": 45.08,
+    "lon": 146.28,
+    "mslp_hpa": 967.3
+  },
+  "min_mslp_hpa": 966.5,
+  "onset_standard_h": null,
+  "completion_standard_h": null,
+  "onset_hart_h": null,
+  "completion_hart_h": null,
+  "bands": "hart",
+  "class_sequence": "1 0-6, - 12",
+  "class_sequence_standard": "3 0-6, - 12",
+  "fsu_number": 111,
+  "fsu": {
+    "number": 111,
+    "lat": 48.34,
+    "lon": 146.32,
+    "distance_km": 158,
+    "url": "http://moe.met.fsu.edu/cyclonephase/gfs/fcst/archive/27010112/111.html"
+  },
+  "track_end": "merged into AUTO_270101_01 at +24 h",
+  "merged_into": {
+    "name": "AUTO_270101_01",
+    "fhr": 24,
+    "distance_km": 0
+  },
+  "note": "merged into AUTO_270101_01 at +24 h",
+  "discovered": {
+    "lat": 46.95,
+    "lon": 146.77,
+    "mslp_hpa": 969.85,
+    "basin": "NPAC"
+  }
+}
